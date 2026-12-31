@@ -1,0 +1,25 @@
+{
+  "title": "Synthetic C-Major Cadence Example",
+  "ppq": 1920,
+  "bpm": 120.0,
+  "notes": [
+    {"track": 0, "pitch": 64, "on": 0.0, "off": 0.5, "vel": 84},
+    {"track": 0, "pitch": 67, "on": 0.0, "off": 0.5, "vel": 80},
+    {"track": 1, "pitch": 48, "on": 0.0, "off": 0.5, "vel": 76},
+    {"track": 0, "pitch": 65, "on": 0.5, "off": 1.0, "vel": 86},
+    {"track": 0, "pitch": 69, "on": 0.5, "off": 1.0, "vel": 82},
+    {"track": 1, "pitch": 53, "on": 0.5, "off": 1.0, "vel": 78},
+    {"track": 0, "pitch": 67, "on": 1.0, "off": 1.5, "vel": 88},
+    {"track": 0, "pitch": 71, "on": 1.0, "off": 1.5, "vel": 84},
+    {"track": 1, "pitch": 55, "on": 1.0, "off": 1.5, "vel": 78},
+    {"track": 0, "pitch": 64, "on": 1.5, "off": 2.0, "vel": 82},
+    {"track": 0, "pitch": 72, "on": 1.5, "off": 2.0, "vel": 90},
+    {"track": 1, "pitch": 48, "on": 1.5, "off": 2.0, "vel": 80}
+  ],
+  "pedal": [
+    [0.0, 0.48],
+    [0.5, 0.98],
+    [1.0, 1.48],
+    [1.5, 1.98]
+  ]
+}
