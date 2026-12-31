@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audio-grounded-transcription"
+version = "0.1.0"
+description = "Forensic audio-grounded music transcription toolkit: inharmonic partial analysis, stereo/side attack cross-correlation, multi-model reconciliation, and single-source-of-truth MIDI/LilyPond/PDF verification."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Kevin Y" },
+]
+keywords = [
+  "music-transcription",
+  "audio-forensics",
+  "mir",
+  "lilypond",
+  "midi",
+  "sheet-music",
+  "agent-skill",
+  "codex",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Multimedia :: Sound/Audio :: Analysis",
+]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "soundfile>=0.12",
+  "mido>=1.3",
+]
+
+[project.optional-dependencies]
+resample = ["soxr>=0.3"]
+pdf = ["PyMuPDF>=1.23", "Pillow>=10.0"]
+dev = ["pytest>=8.0"]
+all = ["soxr>=0.3", "PyMuPDF>=1.23", "Pillow>=10.0", "pytest>=8.0"]
+
+[project.scripts]
+agt = "audio_grounded_transcription.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
